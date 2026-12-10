@@ -1,2 +1,2 @@
-# react_vite
-Course on react vite
+# n8n-course
+Course on n8n-course
